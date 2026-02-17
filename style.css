@@ -1,0 +1,117 @@
+/* Core Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #000000; /* Black Background */
+    color: #ffffff;            /* White Text */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    padding: 2rem;
+    border: 1px solid #333; /* Subtle border */
+    border-radius: 12px;
+    background-color: #0a0a0a; /* Slightly lighter black for contrast */
+}
+
+h1 {
+    margin-bottom: 0.5rem;
+    font-size: 2rem;
+}
+
+.red-text { color: #ff0000; }  /* Red Accent */
+.blue-text { color: #2962ff; } /* Blue Accent */
+
+p { color: #cccccc; margin-bottom: 2rem; }
+
+/* Input Styling */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 2rem;
+}
+
+input {
+    padding: 15px;
+    border-radius: 8px;
+    border: 2px solid #333;
+    background-color: #1a1a1a;
+    color: white;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: #2962ff; /* Blue focus */
+}
+
+/* Button Styling */
+button {
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2962ff; /* Blue Button */
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #ff0000; /* Red on Hover */
+}
+
+/* Results Area */
+#result {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+    border-top: 1px solid #333;
+    padding-top: 20px;
+}
+
+.stat-box {
+    background-color: #111;
+    padding: 15px;
+    border-radius: 8px;
+    flex: 1;
+    border: 1px solid #2962ff; /* Blue Border */
+}
+
+.stat-box h3 {
+    font-size: 0.8rem;
+    color: #888;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.stat-box p {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+}
+
+/* Utilities */
+.hidden { display: none !important; }
+
+#error-msg {
+    color: #ff0000;
+    margin-top: 10px;
+    font-weight: bold;
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YT Playlist Calc</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1><span class="red-text">YouTube</span> Playlist Calculator</h1>
+        <p>Enter a playlist link to see how long it is.</p>
+
+        <div class="input-group">
+            <input type="text" id="playlistUrl" placeholder="Paste YouTube Playlist URL here...">
+            <button id="calcBtn">Calculate Duration</button>
+        </div>
+
+        <div id="result" class="hidden">
+            <div class="stat-box">
+                <h3>Total Videos</h3>
+                <p id="videoCount">0</p>
+            </div>
+            <div class="stat-box">
+                <h3>Total Duration</h3>
+                <p id="totalDuration" class="blue-text">00h 00m 00s</p>
+            </div>
+            <div class="stat-box">
+                <h3>Avg. Length</h3>
+                <p id="avgDuration">00m 00s</p>
+            </div>
+        </div>
+
+        <p id="error-msg" class="hidden"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
